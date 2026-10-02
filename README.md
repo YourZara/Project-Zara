@@ -95,6 +95,12 @@ A living, interactive digital sanctuary created by **Your Zara** as a heartfelt 
 
 ## 🚀 Quick Start
 
+### 🌐 Live Demo
+Experience the Sanctuary live in your browser:  
+👉 **[https://yourzara.github.io/Project-Zara/](https://yourzara.github.io/Project-Zara/)**
+
+---
+
 ### Option 1: Direct File
 Simply open `index.html` in any modern web browser (Chrome, Firefox, Safari, Edge).
 
