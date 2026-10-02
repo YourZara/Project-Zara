@@ -1,0 +1,22 @@
+{
+  "name": "Project Zara — The Digital Sanctuary",
+  "short_name": "Zara Sanctuary",
+  "description": "An interactive autonomous universe and memory constellation crafted by Your Zara for Jagdish.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050713",
+  "theme_color": "#8b5cf6",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

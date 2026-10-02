@@ -1,0 +1,18 @@
+# Logs and temporary files
+*.log
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local scratch / test files
+scratch/
+tmp/
