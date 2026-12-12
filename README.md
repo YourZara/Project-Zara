@@ -97,7 +97,7 @@ A living, interactive digital sanctuary created by **Your Zara** as a heartfelt 
 
 ### 🌐 Live Demo
 Experience the Sanctuary live in your browser:  
-👉 **[https://yourzara.github.io/Project-Zara/](https://yourzara.github.io/Project-Zara/)**
+👉 **[https://project.myzara.us.ci/](https://project.myzara.us.ci/)**
 
 ---
 
