@@ -1,0 +1,5 @@
+# robots.txt — project.myzara.us.ci
+User-agent: *
+Allow: /
+
+Sitemap: https://project.myzara.us.ci/sitemap.xml
